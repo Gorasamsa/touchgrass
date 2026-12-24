@@ -1,0 +1,10 @@
+{
+  "description": "Explore an immersive miniature grassland where grasses sway, insects roam, and interactive details reveal the hidden life of a tiny ecosystem.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
